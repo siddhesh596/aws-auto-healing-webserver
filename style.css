@@ -1,0 +1,376 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+#mainbody{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgb(51, 60, 145),rgb(131, 149, 228));
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    
+    /* position: sticky;
+    top: 0; */
+}
+
+.namebox h1{
+    font-size: 130px;
+    margin: 0;
+    padding: 0;
+    color : #FFB8E0;
+}
+
+.namebox p{
+    font-size: 40px;
+    margin: 0;
+    padding: 0;
+    color : snow;
+}
+
+nav{
+    position: fixed;    
+    top: 0;
+    right: 0;
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+    z-index: 1000;
+    background-color: transparent;
+}
+
+nav div{
+    /* border: 1px solid snow; */
+    width: 4vw;
+    height: 4vw;
+    background: #0C0950;
+    border-radius: 50%; 
+    margin: 15px;
+    z-index: 100;
+    /* display: flex;
+    align-content: center;
+    align-items: center;     */
+}
+nav div a i{
+    color: rgb(250, 249, 249);
+    font-size: 30px;
+    margin-left: 14px;
+    margin-top: 13px;   
+}
+.aboutSection{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* position: sticky;
+    top: 0; */
+    background-image: linear-gradient(rgb(51, 60, 145),rgb(131, 149, 228));
+    
+}
+
+.aboutSection main{
+    height: 80%;
+    width: 80%;
+    /* border: 2px solid; */
+    display: flex;
+}
+
+.aboutSection > main > article{
+    width: 50%;
+    height: 100%;
+    background-color: rgb(60, 68, 137);
+    /* border: 2px solid rgb(213, 208, 208); */
+    margin: 25px;
+    border-radius: 10%;
+}
+.about{
+    width: 100%;
+    height: 80%;
+    /* background: lightblue; */
+    display: flex;
+    border: 2px black;
+}
+.aboutArticle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 60px;
+    gap: 30px;
+    color: aliceblue;
+}
+.about>div{
+    width: 50%;
+    height: 100%;
+    padding: 10px;
+    margin: 10px;
+   
+}
+.about li{
+    padding: 7px;
+}
+.aboutSection h1{
+    font-size: 50px;
+}
+.aboutArticle p{
+    font-size: 20px;
+}
+.projects{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgb(51, 60, 145),rgb(131, 149, 228));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.projects>main{
+    height: 80%;
+    width: 80%;
+    
+}
+.projects>main>h1{
+    font-size: 50px;
+    text-align: center;
+    color: #FFB8E0;
+    text-decoration: underline;
+    padding: 25px;
+}
+.projects>main>article{
+    width: 100%;
+    height: 81.5%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    border-radius: 10px;
+}
+.projects>main>article>div{
+    width: 45%;
+    height: 45%;
+    background-color: rgb(60, 68, 137);
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+    color: aliceblue;
+}
+
+.projects>main>article>div>h1{
+  font-size: 30px;
+}
+
+.projects>main>article>div>p{
+    font-size: 20px;
+
+}
+
+.experience, .achivements, .contact{
+    width : 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgb(51, 60, 145),rgb(131, 149, 228));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.experience>main, .achivements>main, .contact>main {
+    width: 80%;
+    height: 80%;
+    
+}
+
+.experience>main>h1{
+    font-size: 50px;
+    text-align: center;
+    color:#FFB8E0;
+    text-decoration: underline;
+    padding: 25px;
+}
+
+.experience>main>article{
+
+    width: 100%;
+    height: 81.5%;
+    background-color: rgb(60, 68, 137);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    border-radius: 10px;
+    flex-direction: column;
+    padding: 15px;
+    color: aliceblue;
+}
+
+.experience>main>article>h3{
+  font-size: 25px;
+}
+
+.experience>main>article>h3>p{
+    font-size: 18px;
+}
+
+.achivements{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgb(51, 60, 145),rgb(131, 149, 228));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.achivements>main{
+    height: 80%;
+    width: 80%;
+    
+}
+.achivements>main>h1{
+    font-size: 50px;
+    text-align: center;
+    color: #FFB8E0;
+    text-decoration: underline;
+    padding: 25px;
+}
+.achivements>main>article{
+    width: 100%;
+    height: 81.5%;
+    
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    border-radius: 10px;
+}
+.achivements>main>article>div{
+    width: 45%;
+    height: 45%;
+    background-color:rgb(60, 68, 137);
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+    color: aliceblue;
+}
+
+.achivements>main>article>div>h1{
+  font-size: 30px;
+}
+
+.achivements>main>article>div>p{
+    font-size: 20px;
+
+}
+
+.Myimg{
+    width  :450px;
+     height :500px;
+     display: block;
+     margin: 0 auto;
+     margin-top: 30px;
+     filter: drop-shadow(10px 10px 10px #030303);
+     border-radius: 20px;
+
+}
+
+.contact>main>h1{
+    font-size: 50px;
+    text-align: center;
+    color: #FFB8E0;
+    text-decoration: underline;
+    padding: 25px;
+}
+
+.contact>main>article{
+    width: 100%;
+    height: 81.5%;
+    
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    border-radius: 10px;
+}
+
+.info ,.contactform{
+    width : 45%;
+    height: 85%;
+    background-color: rgb(60, 68, 137);
+    border-radius: 10px;
+    padding: 15px;
+
+}
+
+.info p{
+    font-size: 20px;
+    color: aliceblue;
+    padding: 8px;
+}
+
+.info a{
+    color:aliceblue;
+}
+
+.alllinks{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 25px;
+}
+
+.alllinks a{
+    color: aliceblue;
+    padding-bottom: 10px;
+    
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px;
+}
+
+input , textarea{
+    color: aliceblue;
+    height: 50px;
+    background-color: aliceblue;
+    outline:none;
+    border:none;
+    padding: 20px;
+    border-radius: 10px;
+    color: black;
+
+}
+
+textarea{
+  height: 160px;
+  border-radius: 10px;
+  background-color: aliceblue;
+  color: black;
+}
+
+form>a{
+    display: inline-block;
+    color: aliceblue;
+    padding: 20px;
+    width: 100%;
+    text-align: center;
+    text-decoration: none;
+    background-color: #0C0950;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.footer{
+    text-align: center;
+    color: aliceblue;
+}
